@@ -1,0 +1,6 @@
+{
+  "name": "Veritas Desk",
+  "description": "An editorial fake news detection and claim verification website powered by live web corroboration, claim decomposition, and rhetorical signal analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
